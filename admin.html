@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Admin | Ansari Impex</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><a class="logo" href="index.html"><img src="images/logo.png" alt="">ANSARI IMPEX ADMIN</a></div></header>
+<main class="w" style="padding:40px 0;max-width:720px">
+<div id="login"><h2>Sign in</h2><input id="adminName" aria-label="Admin name" placeholder="Admin name" autocomplete="username"><input id="password" type="password" aria-label="Password" placeholder="Admin password"><button class="btn" id="sign">Sign in</button></div>
+<div id="panel" hidden><h2>Manage prices</h2><p id="who"></p>
+<select id="country" aria-label="Country"></select>
+<input id="name" aria-label="Product name" placeholder="Product name">
+<input id="nameAr" dir="rtl" aria-label="Arabic name" placeholder="Arabic name (optional)">
+<input id="price" type="number" min="0" step="0.01" aria-label="Price" placeholder="Price">
+<input id="currency" aria-label="Currency" value="USD" placeholder="Currency">
+<input id="unit" aria-label="Unit" placeholder="Unit, for example kg or ton">
+<label for="image">Product picture (optional)</label><input id="image" type="file" accept="image/*">
+<button class="btn" id="add">Add product</button>
+<div id="list"></div></div>
+<p id="msg" role="status"></p></main>
+<script src="js/countries.js"></script><script src="js/admin.js"></script></body></html>
