@@ -1,5 +1,6 @@
 // English: Arabic. Edit the Arabic wording here
 const ARABIC={
+  "Admin login": "دخول المدير",
   "Your email or phone number": "بريدك الإلكتروني أو رقم هاتفك",
   "Sending your enquiry...": "جارٍ إرسال استفسارك...",
   "Your enquiry has been emailed to us.": "تم إرسال استفسارك إلينا بالبريد الإلكتروني.",
